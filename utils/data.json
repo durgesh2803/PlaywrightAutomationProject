@@ -1,0 +1,29 @@
+[
+  {
+    "firstname": "James",
+    "lastname": "Miller",
+    "city": "Detroit",
+    "address": "Address 1",
+    "state": "CA",
+    "zipcode": "12345",
+    "phonenumber": "1234567890",
+    "ssn": "123123123",
+    "username": "James",
+    "password": "987654321",
+    "confirmpassword": "987654321"
+     
+  },
+  {
+    "firstname": "John",
+    "lastname": "Dutton",
+    "city": "Ranch",
+    "address": "Address 2",
+    "state": "NY",
+    "zipcode": "54321",
+    "phonenumber": "0987654321",
+    "ssn": "1223334444",
+    "username": "John",
+    "password": "password123",
+    "confirmpassword": "password123"
+    }
+  ]
